@@ -1,3 +1,7 @@
+## ▶ Watch Project Demo
+
+[Click here to watch my automation testing demo]("F:\frugal\FrugalTest_video.html")
+
 # FrugalTesting – Automation Testing
 
 This repository contains the automation testing work I completed as part of the Frugal Testing assignment.
