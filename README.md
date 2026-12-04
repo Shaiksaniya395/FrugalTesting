@@ -1,6 +1,6 @@
-## ▶ Watch Project Demo
+## ▶ Watch My Project Demo
 
-[Click here to watch my automation testing demo]("F:\frugal\FrugalTest_video.html")
+[Watch Q1 – UI Automation Demo](https://drive.google.com/file/d/1uBUdcxSdg_kr-xc1iVeR7kH7-K6vABmu/view?usp=sharing)
 
 # FrugalTesting – Automation Testing
 
